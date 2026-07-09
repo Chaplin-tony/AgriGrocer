@@ -1,0 +1,114 @@
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700;9..144,800&family=Inter:wght@400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* AgriGrocer design system — earthy, editorial farm-to-table */
+
+@layer base {
+  :root {
+    --background: 44 38% 96%;           /* warm cream */
+    --foreground: 130 25% 12%;          /* deep forest ink */
+
+    --card: 0 0% 100%;
+    --card-foreground: 130 25% 12%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 130 25% 12%;
+
+    --primary: 142 45% 22%;             /* forest green */
+    --primary-foreground: 44 38% 96%;
+    --primary-glow: 130 40% 38%;
+
+    --secondary: 38 55% 90%;            /* warm tan */
+    --secondary-foreground: 130 25% 12%;
+
+    --muted: 40 25% 92%;
+    --muted-foreground: 130 12% 38%;
+
+    --accent: 35 78% 52%;               /* harvest gold */
+    --accent-foreground: 130 25% 12%;
+
+    --terracotta: 14 65% 52%;
+    --terracotta-foreground: 44 38% 96%;
+
+    --destructive: 0 70% 45%;
+    --destructive-foreground: 44 38% 96%;
+
+    --border: 40 20% 84%;
+    --input: 40 20% 88%;
+    --ring: 142 45% 22%;
+
+    --radius: 0.625rem;
+
+    --gradient-hero: linear-gradient(135deg, hsl(142 45% 22%) 0%, hsl(130 40% 30%) 60%, hsl(35 78% 42%) 100%);
+    --gradient-warm: linear-gradient(180deg, hsl(44 38% 96%) 0%, hsl(38 55% 90%) 100%);
+    --gradient-card: linear-gradient(180deg, hsl(0 0% 100%) 0%, hsl(40 25% 96%) 100%);
+
+    --shadow-sm: 0 1px 2px hsl(130 25% 12% / 0.06);
+    --shadow-soft: 0 8px 24px -8px hsl(130 25% 12% / 0.12);
+    --shadow-elevated: 0 24px 60px -20px hsl(142 45% 22% / 0.28);
+    --shadow-glow: 0 0 60px hsl(35 78% 52% / 0.35);
+
+    --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+
+    --sidebar-background: 142 35% 14%;
+    --sidebar-foreground: 44 38% 92%;
+    --sidebar-primary: 35 78% 52%;
+    --sidebar-primary-foreground: 130 25% 12%;
+    --sidebar-accent: 142 30% 20%;
+    --sidebar-accent-foreground: 44 38% 96%;
+    --sidebar-border: 142 30% 20%;
+    --sidebar-ring: 35 78% 52%;
+  }
+
+  .dark {
+    --background: 130 20% 8%;
+    --foreground: 44 38% 94%;
+    --card: 130 22% 11%;
+    --card-foreground: 44 38% 94%;
+    --popover: 130 22% 11%;
+    --popover-foreground: 44 38% 94%;
+    --primary: 130 40% 55%;
+    --primary-foreground: 130 25% 8%;
+    --primary-glow: 130 50% 65%;
+    --secondary: 130 18% 18%;
+    --secondary-foreground: 44 38% 94%;
+    --muted: 130 18% 16%;
+    --muted-foreground: 44 12% 65%;
+    --accent: 35 78% 58%;
+    --accent-foreground: 130 25% 8%;
+    --terracotta: 14 65% 60%;
+    --terracotta-foreground: 130 25% 8%;
+    --destructive: 0 65% 50%;
+    --destructive-foreground: 44 38% 94%;
+    --border: 130 18% 20%;
+    --input: 130 18% 20%;
+    --ring: 130 40% 55%;
+  }
+}
+
+@layer base {
+  * { @apply border-border; }
+  body {
+    @apply bg-background text-foreground antialiased;
+    font-family: 'Inter', system-ui, sans-serif;
+  }
+  h1, h2, h3, h4, .font-display {
+    font-family: 'Fraunces', Georgia, serif;
+    font-feature-settings: "ss01", "ss02";
+    letter-spacing: -0.02em;
+  }
+}
+
+@layer utilities {
+  .bg-gradient-hero { background: var(--gradient-hero); }
+  .bg-gradient-warm { background: var(--gradient-warm); }
+  .bg-gradient-card { background: var(--gradient-card); }
+  .shadow-soft { box-shadow: var(--shadow-soft); }
+  .shadow-elevated { box-shadow: var(--shadow-elevated); }
+  .shadow-glow { box-shadow: var(--shadow-glow); }
+  .transition-smooth { transition: var(--transition-smooth); }
+  .text-balance { text-wrap: balance; }
+}
